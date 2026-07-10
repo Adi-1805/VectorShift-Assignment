@@ -4,6 +4,8 @@ VectorShift Flow Builder is a drag-and-drop visual interface for constructing an
 
 The project is structured with a **React Flow** frontend (managing state via **Zustand**) and a **FastAPI** Python backend (running graph parsing and Directed Acyclic Graph (DAG) cycle detection).
 
+Check out the Demo at [https://youtu.be/hnNfTReN3A0](https://youtu.be/hnNfTReN3A0).
+
 ---
 
 ## Key Features
